@@ -26,7 +26,7 @@ No bloated templates. Pure code, tight math, ruthless frame budgets.
 
 | System | Architecture | Highlights | Links |
 | :--- | :--- | :--- | :--- |
-| **`CARBONIBON`** | `Three.js` · `GLSL` · `GPGPU FBO` · `SDF Raymarching` · `GSAP` · `Lenis` · `Tempus` | Monochrome dark-edit 3D monograph — real-time strange attractors, Bayer/halftone shader pipeline, zero `.glb`, Zero-GC frame loop | [Live](https://carbonibon.github.io) · [Code](https://github.com/carbonibon/carbonibon.github.io) |
+| **`CARBONIBON`** | `Three.js` · `GLSL3` · `CatmullRomCurve3` · `Lenis` · `Tempus` | Monochrome 4-act 3D cinema world — instanced monolith canyon, brutalist rib tunnel, 3D artifact slabs, Schwarzschild black hole lensing, Film/Manga HDR post | [Live](https://carbonibon.github.io) · [Code](https://github.com/carbonibon/carbonibon.github.io) |
 | **`AXON-01`** | `Three.js` · `React 19` · `TypeScript` · `GSAP` · `Lenis` · `Tempus` | Hackathon build — 20,000 GPU procedural neurons, 440 axon fibers, exploded CAD capsule, `0` external models, `~16` draw calls | [Live](https://axon-3d-experience.vercel.app) · [Code](https://github.com/Oguzhancnbaz/axon-3d-experience) |
 
 ---
@@ -35,8 +35,8 @@ No bloated templates. Pure code, tight math, ruthless frame budgets.
 
 ```text
 RUNTIME     JavaScript (8+ yrs) · TypeScript (Strict) · Vite · React 19
-GRAPHICS    Three.js · WebGL2 / GLSL · GPGPU Ping-Pong · SDF Raymarching · Post-Processing
-MOTION      GSAP ScrollTrigger · Lenis · Tempus (Unified Single-RAF Architecture)
+GRAPHICS    WebGL2 / GLSL3 · Three.js · Schwarzschild Lensing · Instanced Megastructures · HDR Post
+MOTION      Catmull-Rom Splines · Lenis · Tempus (Unified Zero-GC Single-RAF Loop)
 EXPLORING   Applied AI Systems · Dynamical Systems · Computational Physics
 ```
 
