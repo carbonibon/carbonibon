@@ -8,7 +8,7 @@
 
 <p align="center">
   <samp>
-    <a href="https://carbonibon.vercel.app">3d monograph</a> &nbsp;·&nbsp;
+    <a href="https://carbonibon.github.io">3d monograph</a> &nbsp;·&nbsp;
     <a href="https://axon-3d-experience.vercel.app">axon-01</a> &nbsp;·&nbsp;
     <a href="https://github.com/carbonibon?tab=repositories">repositories</a>
   </samp>
@@ -26,7 +26,7 @@ No bloated templates. Pure code, tight math, ruthless frame budgets.
 
 | System | Architecture | Highlights | Links |
 | :--- | :--- | :--- | :--- |
-| **`CARBONIBON`** | `Three.js` · `GLSL` · `GPGPU FBO` · `SDF Raymarching` · `GSAP` · `Lenis` · `Tempus` | Monochrome dark-edit 3D monograph — real-time strange attractors, Bayer/halftone shader pipeline, zero `.glb`, Zero-GC frame loop | *Launching* |
+| **`CARBONIBON`** | `Three.js` · `GLSL` · `GPGPU FBO` · `SDF Raymarching` · `GSAP` · `Lenis` · `Tempus` | Monochrome dark-edit 3D monograph — real-time strange attractors, Bayer/halftone shader pipeline, zero `.glb`, Zero-GC frame loop | [Live](https://carbonibon.github.io) · [Code](https://github.com/carbonibon/carbonibon.github.io) |
 | **`AXON-01`** | `Three.js` · `React 19` · `TypeScript` · `GSAP` · `Lenis` · `Tempus` | Hackathon build — 20,000 GPU procedural neurons, 440 axon fibers, exploded CAD capsule, `0` external models, `~16` draw calls | [Live](https://axon-3d-experience.vercel.app) · [Code](https://github.com/Oguzhancnbaz/axon-3d-experience) |
 
 ---
