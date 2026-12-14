@@ -8,7 +8,7 @@
 
 <p align="center">
   <samp>
-    <a href="https://carbonibon.github.io">3d monograph</a> &nbsp;·&nbsp;
+    <a href="https://carbonibon.github.io">dual-reality chamber</a> &nbsp;·&nbsp;
     <a href="https://axon-3d-experience.vercel.app">axon-01</a> &nbsp;·&nbsp;
     <a href="https://github.com/carbonibon?tab=repositories">repositories</a>
   </samp>
@@ -26,7 +26,7 @@ No bloated templates. Pure code, tight math, ruthless frame budgets.
 
 | System | Architecture | Highlights | Links |
 | :--- | :--- | :--- | :--- |
-| **`CARBONIBON`** | `Three.js` · `GLSL3` · `Lenis` · `Tempus` | Issue 06 interactive dark-edit seinen manga 3D world — 6 bespoke monochrome plates, katana swipe slicing, 36/48-shard polygon fracture, Domain Expansion Black Hole sandbox, Ink/Manga/Dark HDR post | [Live](https://carbonibon.github.io) · [Code](https://github.com/carbonibon/carbonibon.github.io) |
+| **`CARBONIBON v4`** | `WebGL2 / GLSL3` · `Three.js` · `GSAP` · `Lenis` · `Tempus` | Dual-Reality Obsidian Chamber — `128×128` Eulerian Navier-Stokes X-Ray fluid solver, Katana vorticity cleave, `88/120` instanced chamfered shards + 3D Gravity Well, Snell/Beer-Lambert obsidian prisms, Flamm's Paraboloid & RK2 Schwarzschild slingshot (`<= 16` draws, `EN/TR`) | [Live](https://carbonibon.github.io) · [Code](https://github.com/carbonibon/carbonibon.github.io) |
 | **`AXON-01`** | `Three.js` · `React 19` · `TypeScript` · `GSAP` · `Lenis` · `Tempus` | Hackathon build — 20,000 GPU procedural neurons, 440 axon fibers, exploded CAD capsule, `0` external models, `~16` draw calls | [Live](https://axon-3d-experience.vercel.app) · [Code](https://github.com/Oguzhancnbaz/axon-3d-experience) |
 
 ---
@@ -35,13 +35,13 @@ No bloated templates. Pure code, tight math, ruthless frame budgets.
 
 ```text
 RUNTIME     JavaScript (8+ yrs) · TypeScript (Strict) · Vite · React 19
-GRAPHICS    WebGL2 / GLSL3 · Three.js · Schwarzschild Lensing · Polygon Shatter · HDR Post
-MOTION      Keyframed Catmull-Rom Splines · Lenis · Tempus (Unified Zero-GC Single-RAF Loop)
+GRAPHICS    WebGL2 / GLSL3 · Navier-Stokes Fluid · Snell & Beer-Lambert Optics · Schwarzschild RK2
+MOTION      Scroll-Keyframed Catmull-Rom Splines · GSAP · Lenis · Tempus (Zero-GC Single-RAF Loop)
 EXPLORING   Applied AI Systems · Dynamical Systems · Computational Physics
 ```
 
 ---
 
 <p align="center">
-  <samp>C-06 // engineered in monochrome</samp>
+  <samp>V4 // dual-reality obsidian chamber</samp>
 </p>
